@@ -1,0 +1,58 @@
+# JARVIS 3.0 — Python Environment
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+dist/
+build/
+*.so
+
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# JARVIS Data (sensitive / user-specific)
+data/security.json
+data/error_log.json
+data/memory.json
+data/preferences.json
+data/activity_log.json
+data/habits.json
+data/pomodoro.json
+data/reminders.json
+data/email_config.json
+data/linkedin_profile/
+data/twitter_profile/
+data/whatsapp_profile/
+data/*_profile/
+data/brain_memory.json
+
+# Temp files
+temp/
+*.ogg
+*.mp3
+/tmp/
+
+# Logs
+logs/
+
+# Environment vars
+.env
+
+# Misc
+*.bak
+*.tmp
